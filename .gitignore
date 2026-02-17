@@ -1,0 +1,5 @@
+model/fruits/
+__pycache__/
+*.pyc
+*.h5
+.env

@@ -1,0 +1,28 @@
+body {
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    margin-top: 80px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff7b54;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.preview {
+    margin-top: 20px;
+    width: 200px;
+}
